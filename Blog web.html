@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subhan's Blog - Multi-Topic</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Lato', sans-serif; }
+    body { background:#f4f4f4; color:#222; line-height:1.6; }
+
+    header { background:#1a1a1a; color:#fff; padding:25px 0; }
+    header h1 { text-align:center; font-size:3rem; font-weight:bold; letter-spacing:1px; }
+    nav { display:flex; justify-content:center; margin-top:15px; flex-wrap:wrap; }
+    nav a { margin:10px 20px; font-weight:bold; color:#fff; transition:0.3s; }
+    nav a:hover { color:#FFD700; }
+
+    .hero { 
+      background: url('https://images.unsplash.com/photo-1542831371-d531d36971e6?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover; 
+      height: 650px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#fff; position:relative;
+    }
+    .hero::after {
+      content: '';
+      position:absolute;
+      top:0; left:0; right:0; bottom:0;
+      background: rgba(26,26,26,0.7);
+    }
+    .hero-content { position:relative; z-index:1; }
+    .hero h2 { font-size:3rem; margin-bottom:15px; color:#FFD700; }
+    .hero p { font-size:1.2rem; max-width:700px; margin:0 auto 20px; color:#ddd; }
+    .hero a { padding:12px 25px; background:#800080; color:#fff; font-weight:bold; border-radius:8px; transition:0.3s; }
+    .hero a:hover { background:#a020f0; }
+
+    .category { padding:60px 20px; }
+    .category h2 { text-align:center; color:#800080; font-size:2.5rem; margin-bottom:30px; position:relative; }
+    .category h2::after {
+      content:'';
+      display:block;
+      width:80px;
+      height:4px;
+      background:#FFD700;
+      margin:10px auto 0;
+      border-radius:2px;
+    }
+
+    .posts { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; }
+    .post { background:#fff; border-radius:12px; padding:15px; box-shadow:0 6px 18px rgba(0,0,0,0.1); transition:0.3s; }
+    .post:hover { transform:translateY(-7px); box-shadow:0 10px 25px rgba(0,0,0,0.15); }
+    .post img { width:100%; border-radius:12px; margin-bottom:12px; }
+    .post h3 { color:#800080; margin-bottom:8px; font-size:1.3rem; }
+    .post p { font-size:1rem; color:#444; }
+    .post a { color:#800080; font-weight:bold; display:inline-block; margin-top:10px; transition:0.3s; }
+    .post a:hover { color:#FFD700; }
+
+    footer { background:#1a1a1a; color:#fff; text-align:center; padding:40px 20px; margin-top:50px; }
+    footer a { color:#FFD700; margin:0 10px; }
+
+    @media(max-width:768px){
+      .hero { height:500px; }
+      .hero h2 { font-size:2.2rem; }
+      .hero p { font-size:1rem; }
+    }
+    @media(max-width:480px){
+      nav a { margin:8px 12px; font-size:0.9rem; }
+      .hero h2 { font-size:1.8rem; }
+      .hero p { font-size:0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Subhan's Blog</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#technology">Technology</a>
+    <a href="#health">Health</a>
+    <a href="#travel">Travel</a>
+    <a href="#money">Money</a>
+    <a href="#movies">Movies</a>
+    <a href="#education">Education</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Welcome to Subhan's Multi-Topic Blog!</h2>
+    <p>Explore fresh articles on Technology, Health, Travel, Money, Movies, and Education. Stay informed, inspired, and entertained!</p>
+    <a href="#technology">Read Latest Posts</a>
+  </div>
+</section>
+
+<!-- ===== Technology Section ===== -->
+<section class="category" id="technology">
+  <h2>Technology</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="Tech Gadget">
+      <h3>Top Gadgets of 2026</h3>
+      <p>Discover the latest gadgets shaping our world in 2026.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1581092795361-30d60d58e46c?auto=format&fit=crop&w=400&q=80" alt="AI">
+      <h3>AI in Everyday Life</h3>
+      <p>How artificial intelligence is transforming our daily routines.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Health Section ===== -->
+<section class="category" id="health">
+  <h2>Health</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1554284126-4f00b6fbc28c?auto=format&fit=crop&w=400&q=80" alt="Fitness">
+      <h3>10 Tips for a Healthy Life</h3>
+      <p>Simple ways to maintain a healthy lifestyle every day.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=400&q=80" alt="Mental Health">
+      <h3>Boosting Mental Health</h3>
+      <p>Effective strategies for improving your mental wellbeing.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Travel Section ===== -->
+<section class="category" id="travel">
+  <h2>Travel</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Beach">
+      <h3>Top Destinations 2026</h3>
+      <p>Plan your next adventure with these amazing places.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?auto=format&fit=crop&w=400&q=80" alt="Adventure">
+      <h3>Adventure Travel Tips</h3>
+      <p>Essential tips for safe and fun adventure trips.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Money Section ===== -->
+<section class="category" id="money">
+  <h2>Money</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1599058917211-6bfe7b8e28d6?auto=format&fit=crop&w=400&q=80" alt="Finance">
+      <h3>Smart Ways to Save Money</h3>
+      <p>Learn strategies to save money and manage finances effectively.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1573164574394-67f99f2e07b5?auto=format&fit=crop&w=400&q=80" alt="Investing">
+      <h3>Beginner Investing Tips</h3>
+      <p>Simple ways to start investing and grow your wealth.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Movies Section ===== -->
+<section class="category" id="movies">
+  <h2>Movies</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=400&q=80" alt="Movie Release">
+      <h3>Upcoming Movies 2026</h3>
+      <p>Stay tuned for the most anticipated movie releases this year.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=400&q=80" alt="Movie Review">
+      <h3>Movie Reviews</h3>
+      <p>Our honest reviews for the latest films hitting theaters.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Education Section ===== -->
+<section class="category" id="education">
+  <h2>Education</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1581090700227-1f50e7e1d5c3?auto=format&fit=crop&w=400&q=80" alt="Online Courses">
+      <h3>Top Online Courses</h3>
+      <p>Learn new skills and boost your knowledge from home.</p>
+      <a href="#">Read More</a>
+    </div>
+    <div class="post">
+      <img src="https://images.unsplash.com/photo-1581091012184-6ffecb3d2b0d?auto=format&fit=crop&w=400&q=80" alt="Study Tips">
+      <h3>Effective Study Tips</h3>
+      <p>Improve your learning with these proven study techniques.</p>
+      <a href="#">Read More</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Subhan's Blog. All Rights Reserved.</p>
+  <p>Follow us: 
+    <a href="#">Facebook</a> | 
+    <a href="#">Twitter</a> | 
+    <a href="#">Instagram</a>
+  </p>
+</footer>
+
+</body>
+</html>
